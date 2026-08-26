@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_eq2_behav/xsimk -simmode gui -wdb tb_eq2_behav.wdb -simrunnum 0 -socket 52441
+Design successfully loaded
+Design Loading Memory Usage: 197044 KB (Peak: 197100 KB)
+Design Loading CPU Usage: 650 ms
