@@ -1,19 +1,4 @@
 Time resolution is 1 ps
- t a b | aeqb
-                   0 00 00 | 1
-               10000 00 01 | 0
-               20000 00 10 | 0
-               30000 00 11 | 0
-               40000 01 00 | 0
-               50000 01 01 | 1
-               60000 01 10 | 0
-               70000 01 11 | 0
-               80000 10 00 | 0
-               90000 10 01 | 0
-              100000 10 10 | 1
-              110000 10 11 | 0
-              120000 11 00 | 0
-              130000 11 01 | 0
-              140000 11 10 | 0
-              150000 11 11 | 1
-$finish called at time : 160 ns : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/mini_lab1/mini_lab1.srcs/sim_1/new/tb_eq2.sv" Line 15
+All tests completed.
+$finish called at time : 160 ns : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/mini_lab1/mini_lab1.srcs/sim_1/new/tb_eq2.sv" Line 16
+INFO: xsimkernel Simulation Memory Usage: 278780 KB (Peak: 336312 KB), Simulation CPU Usage: 650 ms

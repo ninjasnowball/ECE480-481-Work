@@ -12,12 +12,12 @@ module tb_eq2(
 		      a=ai; b=bi; #10;
 		  end
 		end
+		$display("All tests completed.");
 		$finish;
 	end
-	initial begin
-        $display(" t a b | aeqb");
-        $monitor("%3t %b %b | %b",
-                $time, a, b, aeqb);
-    end
+	always @(a or b or aeqb) begin  
+		if (aeqb !== (a == b))  
+			$error("aeqb failed for a=%0d b=%0d", a, b);     
+	end
 	
 endmodule
