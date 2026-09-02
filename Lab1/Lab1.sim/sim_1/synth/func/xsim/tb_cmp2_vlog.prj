@@ -1,0 +1,9 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../Vivado/2025.2/data/rsb/busdef" \
+"tb_cmp2_func_synth.v" \
+
+sv xil_defaultlib  --include "../../../../../../../Vivado/2025.2/data/rsb/busdef" \
+"../../../../../Lab1.srcs/sim_1/new/tb_cmp2.sv" \
+
+# Do not sort compile order
+nosort

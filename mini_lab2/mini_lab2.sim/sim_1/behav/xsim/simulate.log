@@ -1,4 +1,4 @@
 Time resolution is 1 ps
 Tests complete.
-$finish called at time : 3 ns : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/mini_lab2/mini_lab2.srcs/sim_1/new/tb_CombOp.sv" Line 37
-INFO: xsimkernel Simulation Memory Usage: 278776 KB (Peak: 336308 KB), Simulation CPU Usage: 660 ms
+$finish called at time : 60 ns : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/mini_lab2/mini_lab2.srcs/sim_1/new/tb_CombOp.sv" Line 37
+INFO: xsimkernel Simulation Memory Usage: 278776 KB (Peak: 336308 KB), Simulation CPU Usage: 670 ms

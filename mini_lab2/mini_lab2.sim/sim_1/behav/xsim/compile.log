@@ -2,5 +2,3 @@ INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ninjasnowball/CodeRepos
 INFO: [VRFC 10-311] analyzing module CombOp
 INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/mini_lab2/mini_lab2.srcs/sim_1/new/tb_CombOp.sv" into library xil_defaultlib
 INFO: [VRFC 10-311] analyzing module tb_CombOp
-INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/mini_lab2/mini_lab2.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module glbl

@@ -1,0 +1,10 @@
+Time resolution is 1 ps
+Error: agtb failed for a=0 b=0
+Time: 0 ps  Iteration: 0  Process: /tb_cmp2/Always20_3  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 22
+Error: aeqb failed for a=0 b=0
+Time: 0 ps  Iteration: 0  Process: /tb_cmp2/Always20_3  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 24
+Error: altb failed for a=0 b=0
+Time: 0 ps  Iteration: 0  Process: /tb_cmp2/Always20_3  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 26
+All tests finished
+$finish called at time : 160 ns : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv" Line 16
+INFO: xsimkernel Simulation Memory Usage: 278780 KB (Peak: 336312 KB), Simulation CPU Usage: 670 ms

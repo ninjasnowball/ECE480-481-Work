@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_branch_decision_behav/xsimk -simmode gui -wdb tb_branch_decision_behav.wdb -simrunnum 0 -socket 50503
+Design successfully loaded
+Design Loading Memory Usage: 197056 KB (Peak: 197112 KB)
+Design Loading CPU Usage: 700 ms
+Simulation completed
+Simulation Memory Usage: 278792 KB (Peak: 336324 KB)
+Simulation CPU Usage: 710 ms

@@ -1,0 +1,51 @@
+Time resolution is 1 ps
+Error: agtb failed for a=0 b=0
+Time: 0 ps  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 19
+Error: aeqb failed for a=0 b=0
+Time: 0 ps  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 21
+Error: altb failed for a=0 b=0
+Time: 0 ps  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 23
+Error: agtb failed for a=0 b=0
+Time: 0 ps  Iteration: 1  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 19
+Error: aeqb failed for a=0 b=0
+Time: 0 ps  Iteration: 1  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 21
+Error: altb failed for a=0 b=0
+Time: 0 ps  Iteration: 1  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 23
+Error: aeqb failed for a=0 b=1
+Time: 10 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 21
+Error: altb failed for a=0 b=1
+Time: 10 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 23
+Error: agtb failed for a=1 b=0
+Time: 40 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 19
+Error: altb failed for a=1 b=0
+Time: 40 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 23
+Error: agtb failed for a=1 b=1
+Time: 50 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 19
+Error: aeqb failed for a=1 b=1
+Time: 50 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 21
+Error: aeqb failed for a=1 b=2
+Time: 60 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 21
+Error: altb failed for a=1 b=2
+Time: 60 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 23
+Error: agtb failed for a=2 b=0
+Time: 80 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 19
+Error: altb failed for a=2 b=0
+Time: 80 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 23
+Error: agtb failed for a=2 b=2
+Time: 100 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 19
+Error: aeqb failed for a=2 b=2
+Time: 100 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 21
+Error: aeqb failed for a=2 b=3
+Time: 110 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 21
+Error: altb failed for a=2 b=3
+Time: 110 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 23
+Error: agtb failed for a=3 b=0
+Time: 120 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 19
+Error: altb failed for a=3 b=0
+Time: 120 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 23
+Error: agtb failed for a=3 b=3
+Time: 150 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 19
+Error: aeqb failed for a=3 b=3
+Time: 150 ns  Iteration: 0  Process: /tb_cmp2/Always17_9  Scope: tb_cmp2  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv Line: 21
+$finish called at time : 160 ns : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv" Line 14
+INFO: xsimkernel Simulation Memory Usage: 278800 KB (Peak: 336332 KB), Simulation CPU Usage: 650 ms

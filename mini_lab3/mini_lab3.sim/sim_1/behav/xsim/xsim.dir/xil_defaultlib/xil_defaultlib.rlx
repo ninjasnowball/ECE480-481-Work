@@ -1,0 +1,8 @@
+0.7
+2020.2
+Nov 14 2025
+12:36:23
+/home/ninjasnowball/CodeRepositories/ECE480-481-Work/mini_lab3/mini_lab3.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,uvm,,,,,,
+/home/ninjasnowball/CodeRepositories/ECE480-481-Work/mini_lab3/mini_lab3.srcs/sim_1/new/tb_branch_decision.sv,1788277408,systemVerilog,,,,tb_branch_decision,,uvm,../../../../../../Vivado/2025.2/data/rsb/busdef,,,,,
+/home/ninjasnowball/CodeRepositories/ECE480-481-Work/mini_lab3/mini_lab3.srcs/sources_1/new/branch_decision.sv,1788275772,systemVerilog,,/home/ninjasnowball/CodeRepositories/ECE480-481-Work/mini_lab3/mini_lab3.srcs/sim_1/new/tb_branch_decision.sv,,branch_decision,,uvm,../../../../../../Vivado/2025.2/data/rsb/busdef,,,,,
+/home/ninjasnowball/CodeRepositories/ECE480-481-Work/mini_lab3/mini_lab3.srcs/sources_1/new/op_block.sv,1788275437,systemVerilog,,/home/ninjasnowball/CodeRepositories/ECE480-481-Work/mini_lab3/mini_lab3.srcs/sim_1/new/tb_op_block.sv,,op_block,,uvm,../../../../../../Vivado/2025.2/data/rsb/busdef,,,,,

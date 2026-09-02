@@ -1,0 +1,4 @@
+Time resolution is 1 ps
+All test completed
+$finish called at time : 400 ns : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/mini_lab3/mini_lab3.srcs/sim_1/new/tb_branch_decision.sv" Line 35
+INFO: xsimkernel Simulation Memory Usage: 278792 KB (Peak: 336324 KB), Simulation CPU Usage: 710 ms

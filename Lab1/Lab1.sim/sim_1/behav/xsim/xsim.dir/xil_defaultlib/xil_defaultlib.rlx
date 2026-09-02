@@ -1,0 +1,8 @@
+0.7
+2020.2
+Nov 14 2025
+12:36:23
+/home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,uvm,,,,,,
+/home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv,1787877725,systemVerilog,,,,tb_cmp2,,uvm,../../../../../../Vivado/2025.2/data/rsb/busdef,,,,,
+/home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sources_1/new/cmp1.sv,1787877192,systemVerilog,,/home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sources_1/new/cmp2.sv,,cmp1,,uvm,../../../../../../Vivado/2025.2/data/rsb/busdef,,,,,
+/home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sources_1/new/cmp2.sv,1787877139,systemVerilog,,/home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab1/Lab1.srcs/sim_1/new/tb_cmp2.sv,,cmp2,,uvm,../../../../../../Vivado/2025.2/data/rsb/busdef,,,,,
