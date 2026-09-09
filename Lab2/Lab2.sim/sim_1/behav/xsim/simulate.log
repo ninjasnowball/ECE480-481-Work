@@ -1,0 +1,4 @@
+Time resolution is 1 ps
+All tests have finished
+$finish called at time : 20480 ns : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab2/Lab2.srcs/sim_1/new/tb_datapath.sv" Line 35
+INFO: xsimkernel Simulation Memory Usage: 279060 KB (Peak: 336332 KB), Simulation CPU Usage: 650 ms
