@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_reg_bank_behav/xsimk -simmode gui -wdb tb_reg_bank_behav.wdb -simrunnum 0 -socket 60187
+Design successfully loaded
+Design Loading Memory Usage: 197068 KB (Peak: 197124 KB)
+Design Loading CPU Usage: 640 ms
+Simulation completed
+Simulation Memory Usage: 279064 KB (Peak: 336336 KB)
+Simulation CPU Usage: 640 ms

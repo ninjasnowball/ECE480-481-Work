@@ -1,0 +1,13 @@
+Time resolution is 1 ps
+TEST 1: Normal CPU step
+TEST 2: Unconditional branch
+Error: PC ERROR: expected=a actual=z
+Time: 96 ns  Iteration: 0  Process: /tb_mini_cpu_controlled/check_pc  Scope: tb_mini_cpu_controlled.check_pc  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/new/tb_mini_cpu_controlled.sv Line: 66
+TEST 3: Ignore start while busy
+Error: PC ERROR: expected=b actual=x
+Time: 136 ns  Iteration: 0  Process: /tb_mini_cpu_controlled/check_pc  Scope: tb_mini_cpu_controlled.check_pc  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/new/tb_mini_cpu_controlled.sv Line: 66
+Error: PC ERROR: expected=b actual=x
+Time: 156 ns  Iteration: 0  Process: /tb_mini_cpu_controlled/check_pc  Scope: tb_mini_cpu_controlled.check_pc  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/new/tb_mini_cpu_controlled.sv Line: 66
+FAIL: 3 error(s) detected.
+$finish called at time : 156 ns : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/new/tb_mini_cpu_controlled.sv" Line 275
+INFO: xsimkernel Simulation Memory Usage: 279080 KB (Peak: 336352 KB), Simulation CPU Usage: 680 ms

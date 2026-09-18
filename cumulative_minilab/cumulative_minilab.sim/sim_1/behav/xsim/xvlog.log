@@ -1,0 +1,24 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sources_1/new/branch_decision.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module branch_decision
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sources_1/new/cpu_controller.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cpu_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sources_1/new/cpu_slice.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cpu_slice
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sources_1/new/eq1.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module eq1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sources_1/new/eqN.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module eqN
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sources_1/new/mini_cpu.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mini_cpu
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sources_1/new/mini_cpu_controlled.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mini_cpu_controlled
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sources_1/new/op_block.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module op_block
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sources_1/new/program_counter.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module program_counter
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sources_1/new/regN.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module regN
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/new/tb_mini_cpu_controlled.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_mini_cpu_controlled
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

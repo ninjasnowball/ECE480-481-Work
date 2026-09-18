@@ -1,0 +1,3 @@
+Time resolution is 1 ps
+$finish called at time : 492 ns : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab3/Lab3.srcs/sim_1/new/tb_reg_bank.sv" Line 72
+INFO: xsimkernel Simulation Memory Usage: 279064 KB (Peak: 336336 KB), Simulation CPU Usage: 640 ms

@@ -17,11 +17,6 @@ module tick_generator #(
     // --------------------------------------------------------
 
     always_ff @(posedge clk) begin
-
-        // TODO:
-        // - synchronous reset
-        // - count from 0 to CYCLES-1
-        // - return to zero after CYCLES-1
         if (rst) begin
             count <= '0;
         end else if (count == (CYCLES-1)) begin
@@ -29,15 +24,13 @@ module tick_generator #(
         end else begin
             count <= count + 1'b1;
         end
-
     end
 
 
     // --------------------------------------------------------
     // One-cycle tick
     // --------------------------------------------------------
-
-    // TODO:
-    // tick should be high only while count == CYCLES-1
+    
+    assign tick = ( count == CYCLES-1 );
 
 endmodule
