@@ -1,0 +1,12 @@
+Time resolution is 1 ps
+Error: Error in calculating 4 * 3 as:   0
+Time: 90 ns  Iteration: 0  Process: /tb_mult/Initial16_20  Scope: tb_mult  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab4/Lab4.srcs/sim_1/new/tb_mult.sv Line: 28
+Error: Error in calculating 15 * 15 as:   0
+Time: 500 ns  Iteration: 0  Process: /tb_mult/Initial16_20  Scope: tb_mult  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab4/Lab4.srcs/sim_1/new/tb_mult.sv Line: 49
+Error: Error in calculating 12 * 5 as:   0
+Time: 680 ns  Iteration: 0  Process: /tb_mult/Initial16_20  Scope: tb_mult  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab4/Lab4.srcs/sim_1/new/tb_mult.sv Line: 57
+Error: Error in calculating 3 * 6 as:   0
+Time: 790 ns  Iteration: 0  Process: /tb_mult/Initial16_20  Scope: tb_mult  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab4/Lab4.srcs/sim_1/new/tb_mult.sv Line: 66
+Error: Error in calculating 14 * 2 as:   0
+Time: 1 us  Iteration: 0  Process: /tb_mult/Initial16_20  Scope: tb_mult  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab4/Lab4.srcs/sim_1/new/tb_mult.sv Line: 72
+$finish called at time : 1 us : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab4/Lab4.srcs/sim_1/new/tb_mult.sv" Line 75

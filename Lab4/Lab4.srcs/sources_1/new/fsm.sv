@@ -12,7 +12,7 @@ module fsm(
         S_TO_M
     } state_t;
     
-    state_t state;
+    state_t state = MAIN_GREEN;
     state_t next_state;
     
     always_ff @(posedge clk) begin

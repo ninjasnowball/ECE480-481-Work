@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1790479574">
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="MultTop_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS" Name="MultTop_routed.rqs"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="RDI-RDI" Name="MultTop.vdi"/>
+  <File Type="BG-DRC" Name="MultTop.drc"/>
+  <File Type="BG-BGN" Name="MultTop.bgn"/>
+  <File Type="BITSTR-SYSDEF" Name="MultTop.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="MultTop.ltx"/>
+  <File Type="PL-LTX-FILE" Name="MultTop_pld.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="MultTop_boot.ltx"/>
+  <File Type="LTX-FILE" Name="MultTop.ltx"/>
+  <File Type="PL-BIF-FILE" Name="MultTop_pld.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="MultTop_boot.bif"/>
+  <File Type="BIF-FILE" Name="MultTop.bif"/>
+  <File Type="MMI-FILE" Name="MultTop.mmi"/>
+  <File Type="RBD_FILE" Name="MultTop.rbd"/>
+  <File Type="NPI_FILE" Name="MultTop.npi"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="MultTop_pld_unmask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="MultTop_pld_unmask_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="MultTop_pld_mask.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="MultTop_pld_markers.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="MultTop_pld_clear.rcdo"/>
+  <File Type="PL-RCDO-FILE" Name="MultTop_pld.rcdo"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="MultTop_pld_unmask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="MultTop_pld_shutdown.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="MultTop_pld_mask.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="MultTop_pld_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="MultTop_pld.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="MultTop_boot_markers.rnpi"/>
+  <File Type="BOOT_RNPI_FILE" Name="MultTop_boot.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="MultTop_markers.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="MultTop_markers.rnpi"/>
+  <File Type="RCDO-FILE" Name="MultTop.rcdo"/>
+  <File Type="RNPI_FILE" Name="MultTop.rnpi"/>
+  <File Type="CFI_FILE" Name="MultTop.cfi"/>
+  <File Type="RCFI_FILE" Name="MultTop.rcfi"/>
+  <File Type="PL-PDI-FILE" Name="MultTop_pld.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="MultTop_boot.pdi"/>
+  <File Type="PDI-FILE" Name="MultTop.pdi"/>
+  <File Type="BITSTR-MMI" Name="MultTop.mmi"/>
+  <File Type="BITSTR-BMM" Name="MultTop_bd.bmm"/>
+  <File Type="BITSTR-NKY" Name="MultTop.nky"/>
+  <File Type="BITSTR-RBT" Name="MultTop.rbt"/>
+  <File Type="BITSTR-MSK" Name="MultTop.msk"/>
+  <File Type="BG-BIN" Name="MultTop.bin"/>
+  <File Type="BG-BIT" Name="MultTop.bit"/>
+  <File Type="NOC_SOLUTION_FILE" Name="MultTop.ncr"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="MultTop.nts"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="MultTop_bus_skew_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="MultTop_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="MultTop_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="MultTop_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="MultTop_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="MultTop_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="MultTop_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="MultTop_postroute_physopt.dcp"/>
+  <File Type="ROUTE-RQS-PB" Name="MultTop_rqs_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="MultTop_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="MultTop_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW" Name="MultTop_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="MultTop_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-SIMILARITY" Name="MultTop_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-TIMING-RPX" Name="MultTop_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-TIMING-PB" Name="MultTop_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="MultTop_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="MultTop_route_status.pb"/>
+  <File Type="ROUTE-STATUS" Name="MultTop_route_status.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="MultTop_power_routed.rpx"/>
+  <File Type="ROUTE-PWR-SUM" Name="MultTop_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="MultTop_power_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="MultTop_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="MultTop_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="MultTop_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-RPX" Name="MultTop_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="MultTop_drc_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="MultTop_drc_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="MultTop_utilization_routed.pb"/>
+  <File Type="ROUTE-UTIL" Name="MultTop_utilization_routed.rpt"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="MultTop_routed_bb.dcp"/>
+  <File Type="ROUTE-DCP" Name="MultTop_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="MultTop_routed_error.dcp"/>
+  <File Type="PHYSOPT-TIMING" Name="MultTop_timing_summary_physopted.rpt"/>
+  <File Type="PHYSOPT-DRC" Name="MultTop_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="MultTop_physopt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="MultTop_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="MultTop_postplace_pwropt.dcp"/>
+  <File Type="PLACE-RQA-PB" Name="MultTop_rqa_placed.pb"/>
+  <File Type="PLACE-TIMING" Name="MultTop_timing_summary_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="MultTop_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="MultTop_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-CTRL" Name="MultTop_control_sets_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="MultTop_utilization_placed.pb"/>
+  <File Type="PLACE-UTIL" Name="MultTop_utilization_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="MultTop_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-IO" Name="MultTop_io_placed.rpt"/>
+  <File Type="PLACE-DCP" Name="MultTop_placed.dcp"/>
+  <File Type="PWROPT-TIMING" Name="MultTop_timing_summary_pwropted.rpt"/>
+  <File Type="PWROPT-DRC" Name="MultTop_drc_pwropted.rpt"/>
+  <File Type="PWROPT-DCP" Name="MultTop_pwropt.dcp"/>
+  <File Type="OPT-RQA-PB" Name="MultTop_rqa_opted.pb"/>
+  <File Type="OPT-TIMING" Name="MultTop_timing_summary_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="MultTop.hwdef"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="MultTop_methodology_drc_opted.rpt"/>
+  <File Type="OPT-UTIL-PB" Name="MultTop_utilization_opted.pb"/>
+  <File Type="OPT-UTIL" Name="MultTop_utilization_opted.rpt"/>
+  <File Type="OPT-DRC" Name="MultTop_drc_opted.rpt"/>
+  <File Type="OPT-DCP" Name="MultTop_opt.dcp"/>
+  <File Type="INIT-TIMING" Name="MultTop_timing_summary_init.rpt"/>
+  <File Type="REPORTS-TCL" Name="MultTop_reports.tcl"/>
+  <File Type="PA-TCL" Name="MultTop.tcl"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/fsm.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/MultControl.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/MultData.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/MultRa.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="MultTop"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/ECE480-481-Work/Basys-3-Master.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Basys-3-Master.xdc"/>
+        <Attr Name="ImportTime" Val="1787860122"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/MultTop.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>
