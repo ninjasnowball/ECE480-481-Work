@@ -2,3 +2,6 @@ Running: xsim.dir/tb_mult_time_impl/xsimk -simmode gui -wdb tb_mult_time_impl.wd
 Design successfully loaded
 Design Loading Memory Usage: 197316 KB (Peak: 197316 KB)
 Design Loading CPU Usage: 660 ms
+Simulation completed
+Simulation Memory Usage: 279572 KB (Peak: 336584 KB)
+Simulation CPU Usage: 660 ms

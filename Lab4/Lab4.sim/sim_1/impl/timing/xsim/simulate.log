@@ -10,3 +10,4 @@ Time: 790 ns  Iteration: 0  Process: /tb_mult/Initial16_20  Scope: tb_mult  File
 Error: Error in calculating 14 * 2 as:   0
 Time: 1 us  Iteration: 0  Process: /tb_mult/Initial16_20  Scope: tb_mult  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab4/Lab4.srcs/sim_1/new/tb_mult.sv Line: 72
 $finish called at time : 1 us : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab4/Lab4.srcs/sim_1/new/tb_mult.sv" Line 75
+INFO: xsimkernel Simulation Memory Usage: 279572 KB (Peak: 336584 KB), Simulation CPU Usage: 660 ms

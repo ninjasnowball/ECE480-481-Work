@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_pulse_generator_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_pulse_generator" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="630.318 ns"></ZoomStartTime>
+      <ZoomEndTime time="697.269 ns"></ZoomEndTime>
+      <Cursor1Time time="696.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="533"></NameColumnWidth>
+      <ValueColumnWidth column_width="259"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="19" />
+   <wvobject type="logic" fp_name="/tb_pulse_generator/clk">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_pulse_generator/rst">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_pulse_generator/start">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_pulse_generator/num_pulses">
+      <obj_property name="ElementShortName">num_pulses[3:0]</obj_property>
+      <obj_property name="ObjectShortName">num_pulses[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_pulse_generator/period">
+      <obj_property name="ElementShortName">period[7:0]</obj_property>
+      <obj_property name="ObjectShortName">period[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_pulse_generator/pulse">
+      <obj_property name="ElementShortName">pulse</obj_property>
+      <obj_property name="ObjectShortName">pulse</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_pulse_generator/busy">
+      <obj_property name="ElementShortName">busy</obj_property>
+      <obj_property name="ObjectShortName">busy</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_pulse_generator/done">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_pulse_generator/errors">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_pulse_generator/dut/controller/state">
+      <obj_property name="ElementShortName">state[1:0]</obj_property>
+      <obj_property name="ObjectShortName">state[1:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_pulse_generator/dut/controller/next_state">
+      <obj_property name="ElementShortName">next_state[1:0]</obj_property>
+      <obj_property name="ObjectShortName">next_state[1:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_pulse_generator/dut/controller/store">
+      <obj_property name="ElementShortName">store</obj_property>
+      <obj_property name="ObjectShortName">store</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_pulse_generator/dut/generator/pulse_done">
+      <obj_property name="ElementShortName">pulse_done</obj_property>
+      <obj_property name="ObjectShortName">pulse_done</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_pulse_generator/dut/generator/s_num_pulses">
+      <obj_property name="ElementShortName">s_num_pulses[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_num_pulses[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_pulse_generator/dut/generator/n_count">
+      <obj_property name="ElementShortName">n_count[3:0]</obj_property>
+      <obj_property name="ObjectShortName">n_count[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_pulse_generator/dut/generator/s_period">
+      <obj_property name="ElementShortName">s_period[7:0]</obj_property>
+      <obj_property name="ObjectShortName">s_period[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_pulse_generator/dut/generator/p_count">
+      <obj_property name="ElementShortName">p_count[7:0]</obj_property>
+      <obj_property name="ObjectShortName">p_count[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_pulse_generator/dut/generator/s_pulse">
+      <obj_property name="ElementShortName">s_pulse</obj_property>
+      <obj_property name="ObjectShortName">s_pulse</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_pulse_generator/dut/generator/s_pulse_done">
+      <obj_property name="ElementShortName">s_pulse_done</obj_property>
+      <obj_property name="ObjectShortName">s_pulse_done</obj_property>
+   </wvobject>
+</wave_config>

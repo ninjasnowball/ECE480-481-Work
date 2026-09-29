@@ -1,0 +1,5 @@
+Time resolution is 1 ps
+SANITY TEST: one pulse
+PASS: all implemented tests completed with no errors.
+$finish called at time : 696 ns : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/practicum1/practicum1.srcs/sim_1/new/tb_pulse_generator.sv" Line 589
+INFO: xsimkernel Simulation Memory Usage: 287948 KB (Peak: 336508 KB), Simulation CPU Usage: 680 ms

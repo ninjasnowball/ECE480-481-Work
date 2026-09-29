@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_pulse_generator_behav/xsimk -simmode gui -wdb tb_pulse_generator_behav.wdb -simrunnum 0 -socket 40267
+Design successfully loaded
+Design Loading Memory Usage: 197240 KB (Peak: 197296 KB)
+Design Loading CPU Usage: 670 ms
+Simulation completed
+Simulation Memory Usage: 287948 KB (Peak: 336508 KB)
+Simulation CPU Usage: 680 ms
