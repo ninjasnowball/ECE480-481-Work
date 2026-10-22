@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../../Vivado/2025.2/data/rsb/busdef" \
+"../../../../mini_lab_uart480.srcs/sources_1/new/baud_tick.sv" \
+"../../../../mini_lab_uart480.srcs/sources_1/new/uart_frame_shift.sv" \
+"../../../../mini_lab_uart480.srcs/sources_1/new/uart_tx.sv" \
+"../../../../mini_lab_uart480.srcs/sources_1/new/uart_tx_controller.sv" \
+"../../../../mini_lab_uart480.srcs/sim_1/new/tb_uart_tx.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

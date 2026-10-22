@@ -1,0 +1,3 @@
+Time resolution is 1 ps
+$finish called at time : 250 ns : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab5/Lab5.srcs/sim_1/new/tb_FIFO.sv" Line 147
+INFO: xsimkernel Simulation Memory Usage: 279148 KB (Peak: 336420 KB), Simulation CPU Usage: 650 ms
