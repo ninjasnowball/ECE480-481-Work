@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Nov 17 23:37:23 2026
+# Process ID         : 88651
+# Current directory  : /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab7/Lab7.runs/impl_1
+# Command line       : vivado -log top_level.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_level.tcl -notrace
+# Log file           : /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab7/Lab7.runs/impl_1/top_level.vdi
+# Journal file       : /home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab7/Lab7.runs/impl_1/vivado.jou
+# Running On         : msiarch
+# Platform           : Arch
+# Operating System   : Arch Linux
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i9-12900H
+# CPU Frequency      : 400.104 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33327 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 37622 MB
+# Available Virtual  : 27992 MB
+#-----------------------------------------------------------
+source top_level.tcl -notrace

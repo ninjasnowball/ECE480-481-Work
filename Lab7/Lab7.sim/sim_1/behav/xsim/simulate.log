@@ -1,0 +1,4 @@
+Time resolution is 1 ps
+PASS: stored_cpu -- 5 programs and all retirement checks
+$finish called at time : 840 ns : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/Lab7/Lab7.srcs/sim_1/new/tb_stored_cpu.sv" Line 199
+INFO: xsimkernel Simulation Memory Usage: 288148 KB (Peak: 336708 KB), Simulation CPU Usage: 670 ms

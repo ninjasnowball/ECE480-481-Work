@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../Vivado/2025.2/data/rsb/busdef" \
+"../../../../practicum2.gen/sources_1/ip/practicum_rom_1/sim/practicum_rom.v" \
+
+sv xil_defaultlib  --include "../../../../../../Vivado/2025.2/data/rsb/busdef" \
+"../../../../practicum2.srcs/sources_1/new/rom_streamer.sv" \
+"../../../../practicum2.srcs/sources_1/new/rom_streamer_controller.sv" \
+"../../../../practicum2.srcs/sim_1/new/tb_rom_streamer.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

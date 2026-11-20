@@ -1,0 +1,21 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../../Vivado/2025.2/data/rsb/busdef" \
+"../../../../../../../Downloads/day_15_before/src/cpu_alu.sv" \
+"../../../../../../../Downloads/day_15_before/src/cpu_datapath.sv" \
+"../../../../../../../Downloads/day_15_before/src/cpu_decode.sv" \
+"../../../../../../../Downloads/day_15_before/src/cpu_register_file.sv" \
+"../../../../../../../Downloads/day_15_before/src/cpu_rom.sv" \
+"../../../../../../../Downloads/day_15_before/src/eq1.sv" \
+"../../../../../../../Downloads/day_15_before/src/eqN.sv" \
+"../../../../../../../Downloads/day_15_before/src/op_block.sv" \
+"../../../../../../../Downloads/day_15_before/src/program_counter.sv" \
+"../../../../cumulative_minilab.srcs/sources_1/imports/src/regN.sv" \
+"../../../../cumulative_minilab.srcs/sources_1/new/stored_cpu.sv" \
+"../../../../cumulative_minilab.srcs/sources_1/new/stored_cpu_controller.sv" \
+"../../../../cumulative_minilab.srcs/sim_1/imports/sim/tb_stored_cpu.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

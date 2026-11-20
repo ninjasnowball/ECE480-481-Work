@@ -1,0 +1,21 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../../Vivado/2025.2/data/rsb/busdef" \
+"../../../../Lab7.srcs/sources_1/new/cpu_alu.sv" \
+"../../../../Lab7.srcs/sources_1/new/cpu_datapath.sv" \
+"../../../../Lab7.srcs/sources_1/new/cpu_decode.sv" \
+"../../../../Lab7.srcs/sources_1/new/cpu_register_file.sv" \
+"../../../../Lab7.srcs/sources_1/new/cpu_rom.sv" \
+"../../../../Lab7.srcs/sources_1/new/eq1.sv" \
+"../../../../Lab7.srcs/sources_1/new/eqN.sv" \
+"../../../../Lab7.srcs/sources_1/new/op_block.sv" \
+"../../../../Lab7.srcs/sources_1/new/program_counter.sv" \
+"../../../../Lab7.srcs/sources_1/new/regN.sv" \
+"../../../../Lab7.srcs/sources_1/new/stored_cpu.sv" \
+"../../../../Lab7.srcs/sources_1/new/stored_cpu_controller.sv" \
+"../../../../Lab7.srcs/sim_1/new/tb_stored_cpu.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

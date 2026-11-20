@@ -59,7 +59,7 @@ module stored_cpu #(
         .pc_en(pc_en),
         .wb_sel_imm(wb_sel_imm),
         .halted(halted),
-        .illegal_isntr(illegal_instr),
+        .illegal_instr(illegal_instr),
         .dbg_state(debug_state)
         );
 

@@ -1,0 +1,326 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Nov 12 10:06:55 2026
+# Process ID         : 55624
+# Current directory  : /home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1
+# Command line       : vivado -log design_1_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
+# Log file           : /home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/design_1_wrapper.vds
+# Journal file       : /home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/vivado.jou
+# Running On         : msiarch
+# Platform           : Arch
+# Operating System   : Arch Linux
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i9-12900H
+# CPU Frequency      : 400.000 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33327 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 37622 MB
+# Available Virtual  : 30045 MB
+#-----------------------------------------------------------
+source design_1_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/ninjasnowball/CodeRepositories/Vivado/2025.2/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental /home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top design_1_wrapper -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 55698
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2230.562 ; gain = 482.156 ; free physical = 19853 ; free virtual = 28720
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_wrapper' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'design_1' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:13]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_gpio_0_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_axi_gpio_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_gpio_0_0' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_axi_gpio_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_smc_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_axi_smc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_smc_0' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_axi_smc_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'M00_AXI_awprot' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:144]
+WARNING: [Synth 8-7071] port 'M00_AXI_arprot' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:144]
+WARNING: [Synth 8-7071] port 'M01_AXI_awprot' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:144]
+WARNING: [Synth 8-7071] port 'M01_AXI_arprot' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:144]
+WARNING: [Synth 8-7023] instance 'axi_smc' of module 'design_1_axi_smc_0' has 59 connections declared, but only 55 given [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:144]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_uart16550_0_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_axi_uart16550_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_uart16550_0_0' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_axi_uart16550_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'ip2intc_irpt' of module 'design_1_axi_uart16550_0_0' is unconnected for instance 'axi_uart16550_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:200]
+WARNING: [Synth 8-7071] port 'baudoutn' of module 'design_1_axi_uart16550_0_0' is unconnected for instance 'axi_uart16550_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:200]
+WARNING: [Synth 8-7071] port 'ddis' of module 'design_1_axi_uart16550_0_0' is unconnected for instance 'axi_uart16550_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:200]
+WARNING: [Synth 8-7071] port 'dtrn' of module 'design_1_axi_uart16550_0_0' is unconnected for instance 'axi_uart16550_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:200]
+WARNING: [Synth 8-7071] port 'out1n' of module 'design_1_axi_uart16550_0_0' is unconnected for instance 'axi_uart16550_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:200]
+WARNING: [Synth 8-7071] port 'out2n' of module 'design_1_axi_uart16550_0_0' is unconnected for instance 'axi_uart16550_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:200]
+WARNING: [Synth 8-7071] port 'rtsn' of module 'design_1_axi_uart16550_0_0' is unconnected for instance 'axi_uart16550_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:200]
+WARNING: [Synth 8-7071] port 'rxrdyn' of module 'design_1_axi_uart16550_0_0' is unconnected for instance 'axi_uart16550_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:200]
+WARNING: [Synth 8-7071] port 'txrdyn' of module 'design_1_axi_uart16550_0_0' is unconnected for instance 'axi_uart16550_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:200]
+WARNING: [Synth 8-7023] instance 'axi_uart16550_0' of module 'design_1_axi_uart16550_0_0' has 35 connections declared, but only 26 given [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:200]
+INFO: [Synth 8-6157] synthesizing module 'design_1_clk_wiz_1_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_clk_wiz_1_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_clk_wiz_1_0' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_clk_wiz_1_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_mdm_1_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_mdm_1_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_mdm_1_0' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_mdm_1_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_microblaze_0_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_microblaze_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_microblaze_0_0' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_microblaze_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'Interrupt_Ack' of module 'design_1_microblaze_0_0' is unconnected for instance 'microblaze_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:245]
+WARNING: [Synth 8-7023] instance 'microblaze_0' of module 'design_1_microblaze_0_0' has 52 connections declared, but only 51 given [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:245]
+INFO: [Synth 8-6157] synthesizing module 'microblaze_0_local_memory_imp_1K0VQXK' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:330]
+INFO: [Synth 8-6157] synthesizing module 'design_1_dlmb_bram_if_cntlr_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_dlmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_dlmb_bram_if_cntlr_0' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_dlmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_dlmb_v10_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_dlmb_v10_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_dlmb_v10_0' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_dlmb_v10_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'LMB_Rst' of module 'design_1_dlmb_v10_0' is unconnected for instance 'dlmb_v10' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:455]
+WARNING: [Synth 8-7023] instance 'dlmb_v10' of module 'design_1_dlmb_v10_0' has 25 connections declared, but only 24 given [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:455]
+INFO: [Synth 8-6157] synthesizing module 'design_1_ilmb_bram_if_cntlr_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_ilmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_ilmb_bram_if_cntlr_0' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_ilmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_ilmb_v10_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_ilmb_v10_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_ilmb_v10_0' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_ilmb_v10_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'LMB_Rst' of module 'design_1_ilmb_v10_0' is unconnected for instance 'ilmb_v10' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:501]
+WARNING: [Synth 8-7023] instance 'ilmb_v10' of module 'design_1_ilmb_v10_0' has 25 connections declared, but only 24 given [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:501]
+INFO: [Synth 8-6157] synthesizing module 'design_1_lmb_bram_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_lmb_bram_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_lmb_bram_0' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_lmb_bram_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'rsta_busy' of module 'design_1_lmb_bram_0' is unconnected for instance 'lmb_bram' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:526]
+WARNING: [Synth 8-7071] port 'rstb_busy' of module 'design_1_lmb_bram_0' is unconnected for instance 'lmb_bram' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:526]
+WARNING: [Synth 8-7023] instance 'lmb_bram' of module 'design_1_lmb_bram_0' has 16 connections declared, but only 14 given [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:526]
+INFO: [Synth 8-6155] done synthesizing module 'microblaze_0_local_memory_imp_1K0VQXK' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:330]
+INFO: [Synth 8-6157] synthesizing module 'design_1_rst_clk_wiz_1_100M_0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_rst_clk_wiz_1_100M_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_rst_clk_wiz_1_100M_0' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/.Xil/Vivado-55624-msiarch/realtime/design_1_rst_clk_wiz_1_100M_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'design_1_rst_clk_wiz_1_100M_0' is unconnected for instance 'rst_clk_wiz_1_100M' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:319]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'design_1_rst_clk_wiz_1_100M_0' is unconnected for instance 'rst_clk_wiz_1_100M' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:319]
+WARNING: [Synth 8-7023] instance 'rst_clk_wiz_1_100M' of module 'design_1_rst_clk_wiz_1_100M_0' has 10 connections declared, but only 8 given [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:319]
+INFO: [Synth 8-6155] done synthesizing module 'design_1' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/synth/design_1.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_wrapper' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2324.531 ; gain = 576.125 ; free physical = 19735 ; free virtual = 28603
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2324.531 ; gain = 576.125 ; free physical = 19735 ; free virtual = 28603
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2324.531 ; gain = 576.125 ; free physical = 19735 ; free virtual = 28603
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2328.531 ; gain = 0.000 ; free physical = 19735 ; free virtual = 28603
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_microblaze_0_0/design_1_microblaze_0_0/design_1_microblaze_0_0_in_context.xdc] for cell 'design_1_i/microblaze_0'
+Finished Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_microblaze_0_0/design_1_microblaze_0_0/design_1_microblaze_0_0_in_context.xdc] for cell 'design_1_i/microblaze_0'
+Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_dlmb_v10_0/design_1_dlmb_v10_0/design_1_dlmb_v10_0_in_context.xdc] for cell 'design_1_i/microblaze_0_local_memory/dlmb_v10'
+Finished Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_dlmb_v10_0/design_1_dlmb_v10_0/design_1_dlmb_v10_0_in_context.xdc] for cell 'design_1_i/microblaze_0_local_memory/dlmb_v10'
+Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_ilmb_v10_0/design_1_ilmb_v10_0/design_1_dlmb_v10_0_in_context.xdc] for cell 'design_1_i/microblaze_0_local_memory/ilmb_v10'
+Finished Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_ilmb_v10_0/design_1_ilmb_v10_0/design_1_dlmb_v10_0_in_context.xdc] for cell 'design_1_i/microblaze_0_local_memory/ilmb_v10'
+Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_dlmb_bram_if_cntlr_0/design_1_dlmb_bram_if_cntlr_0/design_1_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'design_1_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Finished Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_dlmb_bram_if_cntlr_0/design_1_dlmb_bram_if_cntlr_0/design_1_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'design_1_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_ilmb_bram_if_cntlr_0/design_1_ilmb_bram_if_cntlr_0/design_1_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'design_1_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Finished Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_ilmb_bram_if_cntlr_0/design_1_ilmb_bram_if_cntlr_0/design_1_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'design_1_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_lmb_bram_0/design_1_lmb_bram_0/design_1_lmb_bram_0_in_context.xdc] for cell 'design_1_i/microblaze_0_local_memory/lmb_bram'
+Finished Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_lmb_bram_0/design_1_lmb_bram_0/design_1_lmb_bram_0_in_context.xdc] for cell 'design_1_i/microblaze_0_local_memory/lmb_bram'
+Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_mdm_1_0/design_1_mdm_1_0/design_1_mdm_1_0_in_context.xdc] for cell 'design_1_i/mdm_1'
+Finished Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_mdm_1_0/design_1_mdm_1_0/design_1_mdm_1_0_in_context.xdc] for cell 'design_1_i/mdm_1'
+Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_1_0/design_1_clk_wiz_1_0/design_1_clk_wiz_1_0_in_context.xdc] for cell 'design_1_i/clk_wiz_1'
+Finished Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_1_0/design_1_clk_wiz_1_0/design_1_clk_wiz_1_0_in_context.xdc] for cell 'design_1_i/clk_wiz_1'
+Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_rst_clk_wiz_1_100M_0/design_1_rst_clk_wiz_1_100M_0/design_1_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'design_1_i/rst_clk_wiz_1_100M'
+Finished Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_rst_clk_wiz_1_100M_0/design_1_rst_clk_wiz_1_100M_0/design_1_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'design_1_i/rst_clk_wiz_1_100M'
+Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_axi_uart16550_0_0/design_1_axi_uart16550_0_0/design_1_axi_uart16550_0_0_in_context.xdc] for cell 'design_1_i/axi_uart16550_0'
+Finished Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_axi_uart16550_0_0/design_1_axi_uart16550_0_0/design_1_axi_uart16550_0_0_in_context.xdc] for cell 'design_1_i/axi_uart16550_0'
+Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_axi_smc_0/design_1_axi_smc_0/design_1_axi_smc_0_in_context.xdc] for cell 'design_1_i/axi_smc'
+Finished Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_axi_smc_0/design_1_axi_smc_0/design_1_axi_smc_0_in_context.xdc] for cell 'design_1_i/axi_smc'
+Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0_in_context.xdc] for cell 'design_1_i/axi_gpio_0'
+Finished Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0_in_context.xdc] for cell 'design_1_i/axi_gpio_0'
+Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2376.184 ; gain = 0.000 ; free physical = 19729 ; free virtual = 28597
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2376.219 ; gain = 0.000 ; free physical = 19729 ; free virtual = 28597
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'design_1_i/microblaze_0_local_memory/lmb_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2376.219 ; gain = 627.812 ; free physical = 19743 ; free virtual = 28612
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2384.188 ; gain = 635.781 ; free physical = 19743 ; free virtual = 28612
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2384.188 ; gain = 635.781 ; free physical = 19743 ; free virtual = 28612
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2384.188 ; gain = 635.781 ; free physical = 19742 ; free virtual = 28613
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2384.188 ; gain = 635.781 ; free physical = 19744 ; free virtual = 28619
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2485.188 ; gain = 736.781 ; free physical = 19766 ; free virtual = 28562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2485.188 ; gain = 736.781 ; free physical = 19766 ; free virtual = 28562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2495.203 ; gain = 746.797 ; free physical = 19758 ; free virtual = 28554
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2682.016 ; gain = 933.609 ; free physical = 19594 ; free virtual = 28389
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2682.016 ; gain = 933.609 ; free physical = 19594 ; free virtual = 28389
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2682.016 ; gain = 933.609 ; free physical = 19594 ; free virtual = 28389
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2682.016 ; gain = 933.609 ; free physical = 19594 ; free virtual = 28389
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2682.016 ; gain = 933.609 ; free physical = 19594 ; free virtual = 28389
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2682.016 ; gain = 933.609 ; free physical = 19594 ; free virtual = 28389
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+------------------------------+----------+
+|      |BlackBox name                 |Instances |
++------+------------------------------+----------+
+|1     |design_1_axi_gpio_0_0         |         1|
+|2     |design_1_axi_smc_0            |         1|
+|3     |design_1_axi_uart16550_0_0    |         1|
+|4     |design_1_clk_wiz_1_0          |         1|
+|5     |design_1_mdm_1_0              |         1|
+|6     |design_1_microblaze_0_0       |         1|
+|7     |design_1_rst_clk_wiz_1_100M_0 |         1|
+|8     |design_1_dlmb_bram_if_cntlr_0 |         1|
+|9     |design_1_dlmb_v10_0           |         1|
+|10    |design_1_ilmb_bram_if_cntlr_0 |         1|
+|11    |design_1_ilmb_v10_0           |         1|
+|12    |design_1_lmb_bram_0           |         1|
++------+------------------------------+----------+
+
+Report Cell Usage: 
++------+----------------------------+------+
+|      |Cell                        |Count |
++------+----------------------------+------+
+|1     |design_1_axi_gpio_0         |     1|
+|2     |design_1_axi_smc            |     1|
+|3     |design_1_axi_uart16550_0    |     1|
+|4     |design_1_clk_wiz_1          |     1|
+|5     |design_1_dlmb_bram_if_cntlr |     1|
+|6     |design_1_dlmb_v10           |     1|
+|7     |design_1_ilmb_bram_if_cntlr |     1|
+|8     |design_1_ilmb_v10           |     1|
+|9     |design_1_lmb_bram           |     1|
+|10    |design_1_mdm_1              |     1|
+|11    |design_1_microblaze_0       |     1|
+|12    |design_1_rst_clk_wiz_1_100M |     1|
+|13    |IBUF                        |    18|
+|14    |OBUF                        |    17|
++------+----------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2682.016 ; gain = 933.609 ; free physical = 19594 ; free virtual = 28389
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2682.016 ; gain = 881.922 ; free physical = 19594 ; free virtual = 28389
+Synthesis Optimization Complete : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2682.023 ; gain = 933.609 ; free physical = 19594 ; free virtual = 28389
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2682.023 ; gain = 0.000 ; free physical = 19754 ; free virtual = 28550
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2682.023 ; gain = 0.000 ; free physical = 19771 ; free virtual = 28567
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 1037d22f
+INFO: [Common 17-83] Releasing license: Synthesis
+51 Infos, 28 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:18 ; elapsed = 00:00:16 . Memory (MB): peak = 2682.051 ; gain = 1061.918 ; free physical = 19771 ; free virtual = 28567
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1821.242; main = 1821.242; forked = 281.492
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3397.273; main = 2682.020; forked = 990.082
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2706.027 ; gain = 0.000 ; free physical = 19771 ; free virtual = 28566
+INFO: [Common 17-1381] The checkpoint '/home/ninjasnowball/CodeRepositories/ECE480-481-Work/ece480_final_theory/ece480_final_theory.runs/synth_1/design_1_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_wrapper_utilization_synth.rpt -pb design_1_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 12 10:07:15 2026...

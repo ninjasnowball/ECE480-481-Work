@@ -1,4 +1,27 @@
 Time resolution is 1 ps
-PASS: cpu_decode (all 256 instruction bytes)
-$finish called at time : 263 ns : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/imports/sim/tb_cpu_decode.sv" Line 64
-INFO: xsimkernel Simulation Memory Usage: 278864 KB (Peak: 336396 KB), Simulation CPU Usage: 690 ms
+WARNING: File programs/program_5.mem referenced on /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sources_1/new/stored_cpu_controller.sv at line 113 cannot be opened for reading. Please ensure that this file is available in the current working directory or parent directory of xsim.dir location specified via -xsimdir switch.
+WARNING: File programs/program_13.mem referenced on /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sources_1/new/stored_cpu_controller.sv at line 113 cannot be opened for reading. Please ensure that this file is available in the current working directory or parent directory of xsim.dir location specified via -xsimdir switch.
+WARNING: File programs/program_invalid.mem referenced on /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sources_1/new/stored_cpu_controller.sv at line 113 cannot be opened for reading. Please ensure that this file is available in the current working directory or parent directory of xsim.dir location specified via -xsimdir switch.
+WARNING: File programs/program_wrap.mem referenced on /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sources_1/new/stored_cpu_controller.sv at line 113 cannot be opened for reading. Please ensure that this file is available in the current working directory or parent directory of xsim.dir location specified via -xsimdir switch.
+Error: five: HALT address/IR
+Time: 60 ns  Iteration: 0  Process: /tb_stored_cpu/check  Scope: tb_stored_cpu.check  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/imports/sim/tb_stored_cpu.sv Line: 55
+Error: five: final register state
+Time: 60 ns  Iteration: 0  Process: /tb_stored_cpu/check  Scope: tb_stored_cpu.check  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/imports/sim/tb_stored_cpu.sv Line: 55
+Error: five: retirement/illegal
+Time: 60 ns  Iteration: 0  Process: /tb_stored_cpu/check  Scope: tb_stored_cpu.check  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/imports/sim/tb_stored_cpu.sv Line: 55
+Error: 13: HALT address/IR
+Time: 60 ns  Iteration: 0  Process: /tb_stored_cpu/check  Scope: tb_stored_cpu.check  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/imports/sim/tb_stored_cpu.sv Line: 55
+Error: 13: final registers
+Time: 60 ns  Iteration: 0  Process: /tb_stored_cpu/check  Scope: tb_stored_cpu.check  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/imports/sim/tb_stored_cpu.sv Line: 55
+Error: 13: retirement/illegal
+Time: 60 ns  Iteration: 0  Process: /tb_stored_cpu/check  Scope: tb_stored_cpu.check  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/imports/sim/tb_stored_cpu.sv Line: 55
+Error: reserved opcode must trap without PC increment/writeback
+Time: 60 ns  Iteration: 0  Process: /tb_stored_cpu/check  Scope: tb_stored_cpu.check  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/imports/sim/tb_stored_cpu.sv Line: 55
+Error: 8-bit modulo arithmetic / wraparound
+Time: 60 ns  Iteration: 0  Process: /tb_stored_cpu/check  Scope: tb_stored_cpu.check  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/imports/sim/tb_stored_cpu.sv Line: 55
+Error: registers/PC must hold while halted
+Time: 120 ns  Iteration: 0  Process: /tb_stored_cpu/check  Scope: tb_stored_cpu.check  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/imports/sim/tb_stored_cpu.sv Line: 55
+Fatal: FAIL: stored_cpu (9 errors)
+Time: 120 ns  Iteration: 0  Process: /tb_stored_cpu/Initial113_62  Scope: tb_stored_cpu  File: /home/ninjasnowball/CodeRepositories/ECE480-481-Work/cumulative_minilab/cumulative_minilab.srcs/sim_1/imports/sim/tb_stored_cpu.sv Line: 157
+$finish called at time : 120 ns
+INFO: xsimkernel Simulation Memory Usage: 288092 KB (Peak: 336652 KB), Simulation CPU Usage: 650 ms
