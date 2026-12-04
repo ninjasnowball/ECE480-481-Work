@@ -1,0 +1,8 @@
+#
+# An unexpected error has occurred (11) Segmentation fault
+#
+Stack:
+/home/ninjasnowball/CodeRepositories/Vivado/2025.2/Vivado/tps/lnx64/jre21.0.5_11/lib//server/libjvm.so(+0xe7195c) [0x7fa00367195c]
+/home/ninjasnowball/CodeRepositories/Vivado/2025.2/Vivado/tps/lnx64/jre21.0.5_11/lib//server/libjvm.so(JVM_handle_linux_signal+0x23e) [0x7fa00367242e]
+/usr/lib/libc.so.6(+0x3e6f0) [0x7fa04303e6f0]
+[0x7fa0049ffca4]

@@ -1,0 +1,29 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../../Vivado/2025.2/data/rsb/busdef" \
+"../../../../final_project.srcs/sources_1/new/baud_tick.sv" \
+"../../../../final_project.srcs/sources_1/imports/new/cpu_alu.sv" \
+"../../../../final_project.srcs/sources_1/imports/new/cpu_datapath.sv" \
+"../../../../final_project.srcs/sources_1/imports/new/cpu_decode.sv" \
+"../../../../final_project.srcs/sources_1/imports/new/cpu_register_file.sv" \
+"../../../../final_project.srcs/sources_1/imports/new/cpu_rom.sv" \
+"../../../../final_project.srcs/sources_1/imports/new/eq1.sv" \
+"../../../../final_project.srcs/sources_1/imports/new/eqN.sv" \
+"../../../../final_project.srcs/sources_1/imports/new/op_block.sv" \
+"../../../../final_project.srcs/sources_1/imports/new/program_counter.sv" \
+"../../../../final_project.srcs/sources_1/imports/new/regN.sv" \
+"../../../../final_project.srcs/sources_1/imports/new/stored_cpu.sv" \
+"../../../../final_project.srcs/sources_1/imports/new/stored_cpu_controller.sv" \
+"../../../../final_project.srcs/sources_1/new/top_level.sv" \
+"../../../../final_project.srcs/sources_1/new/uart_rx.sv" \
+"../../../../final_project.srcs/sources_1/new/uart_rx_controller.sv" \
+"../../../../final_project.srcs/sources_1/new/uart_rx_shift.sv" \
+"../../../../final_project.srcs/sources_1/new/uart_tx.sv" \
+"../../../../final_project.srcs/sources_1/new/uart_tx_controller.sv" \
+"../../../../final_project.srcs/sources_1/new/uart_tx_shift.sv" \
+"../../../../final_project.srcs/sim_1/new/tb_top_level.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

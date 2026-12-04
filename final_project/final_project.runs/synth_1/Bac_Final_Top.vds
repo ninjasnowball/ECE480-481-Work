@@ -1,0 +1,396 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Dec  3 17:25:25 2026
+# Process ID         : 150013
+# Current directory  : /home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.runs/synth_1
+# Command line       : vivado -log Bac_Final_Top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Bac_Final_Top.tcl
+# Log file           : /home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.runs/synth_1/Bac_Final_Top.vds
+# Journal file       : /home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.runs/synth_1/vivado.jou
+# Running On         : msiarch
+# Platform           : Arch
+# Operating System   : Arch Linux
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i9-12900H
+# CPU Frequency      : 2001.216 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33326 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 37621 MB
+# Available Virtual  : 29050 MB
+#-----------------------------------------------------------
+source Bac_Final_Top.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental /home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/utils_1/imports/synth_1/stored_cpu.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/utils_1/imports/synth_1/stored_cpu.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top Bac_Final_Top -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 150054
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2190.199 ; gain = 484.156 ; free physical = 14985 ; free virtual = 26484
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'imm6', assumed default net type 'wire' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/stored_cpu.sv:42]
+INFO: [Synth 8-11241] undeclared symbol 'is_uart', assumed default net type 'wire' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/stored_cpu.sv:45]
+INFO: [Synth 8-11241] undeclared symbol 'take_branch', assumed default net type 'wire' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/stored_cpu.sv:71]
+INFO: [Synth 8-6157] synthesizing module 'Bac_Final_Top' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'stored_cpu' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/stored_cpu.sv:1]
+	Parameter MEM_FILE bound to: program_sub.mem - type: string 
+INFO: [Synth 8-6157] synthesizing module 'cpu_datapath' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/cpu_datapath.sv:1]
+	Parameter MEM_FILE bound to: program_sub.mem - type: string 
+WARNING: [Synth 8-589] replacing case/wildcard equality operator !== with logical equality operator != [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/cpu_datapath.sv:41]
+INFO: [Synth 8-6157] synthesizing module 'program_counter' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/program_counter.sv:3]
+	Parameter WIDTH bound to: 32'sb00000000000000000000000000000100 
+INFO: [Synth 8-6157] synthesizing module 'regN' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/regN.sv:3]
+	Parameter WIDTH bound to: 32'sb00000000000000000000000000000100 
+INFO: [Synth 8-6155] done synthesizing module 'regN' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/regN.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'program_counter' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/program_counter.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'cpu_rom' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/cpu_rom.sv:2]
+	Parameter MEM_FILE bound to: program_sub.mem - type: string 
+INFO: [Synth 8-3876] $readmem data file 'program_sub.mem' is read successfully [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/cpu_rom.sv:13]
+INFO: [Synth 8-6155] done synthesizing module 'cpu_rom' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/cpu_rom.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'regN__parameterized0' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/regN.sv:3]
+	Parameter WIDTH bound to: 32'sb00000000000000000000000000010000 
+INFO: [Synth 8-6155] done synthesizing module 'regN__parameterized0' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/regN.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'cpu_decode' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/cpu_decode.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'cpu_decode' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/cpu_decode.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'cpu_register_file' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/cpu_register_file.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'regN__parameterized1' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/regN.sv:3]
+	Parameter WIDTH bound to: 32'sb00000000000000000000000000001000 
+INFO: [Synth 8-6155] done synthesizing module 'regN__parameterized1' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/regN.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'cpu_register_file' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/cpu_register_file.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'cpu_alu' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/cpu_alu.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'op_block' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/op_block.sv:3]
+	Parameter WIDTH bound to: 32'sb00000000000000000000000000001000 
+INFO: [Synth 8-6157] synthesizing module 'eqN' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/eqN.sv:3]
+	Parameter N bound to: 32'sb00000000000000000000000000001000 
+INFO: [Synth 8-6157] synthesizing module 'eq1' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/eq1.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'eq1' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/eq1.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'eqN' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/eqN.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'op_block' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/op_block.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'cpu_alu' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/cpu_alu.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'cpu_datapath' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/cpu_datapath.sv:1]
+WARNING: [Synth 8-689] width (8) of port connection 'ir' does not match port width (16) of module 'cpu_datapath' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/stored_cpu.sv:41]
+WARNING: [Synth 8-689] width (1) of port connection 'imm6' does not match port width (6) of module 'cpu_datapath' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/stored_cpu.sv:42]
+WARNING: [Synth 8-689] width (3) of port connection 'alu_op' does not match port width (4) of module 'cpu_datapath' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/stored_cpu.sv:46]
+WARNING: [Synth 8-7071] port 'tx_data' of module 'cpu_datapath' is unconnected for instance 'u_datapath' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/stored_cpu.sv:35]
+WARNING: [Synth 8-7023] instance 'u_datapath' of module 'cpu_datapath' has 33 connections declared, but only 32 given [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/stored_cpu.sv:35]
+INFO: [Synth 8-6157] synthesizing module 'stored_cpu_controller' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/stored_cpu_controller.sv:1]
+INFO: [Synth 8-226] default block is never used [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/stored_cpu_controller.sv:55]
+INFO: [Synth 8-6155] done synthesizing module 'stored_cpu_controller' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/stored_cpu_controller.sv:1]
+INFO: [Synth 8-226] default block is never used [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/stored_cpu.sv:79]
+INFO: [Synth 8-6155] done synthesizing module 'stored_cpu' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/imports/new/stored_cpu.sv:1]
+WARNING: [Synth 8-7071] port 'debug_sel' of module 'stored_cpu' is unconnected for instance 'u_cpu' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:13]
+WARNING: [Synth 8-7071] port 'debug_reg' of module 'stored_cpu' is unconnected for instance 'u_cpu' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:13]
+WARNING: [Synth 8-7071] port 'debug_pc' of module 'stored_cpu' is unconnected for instance 'u_cpu' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:13]
+WARNING: [Synth 8-7071] port 'debug_ir' of module 'stored_cpu' is unconnected for instance 'u_cpu' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:13]
+WARNING: [Synth 8-7071] port 'debug_state' of module 'stored_cpu' is unconnected for instance 'u_cpu' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:13]
+WARNING: [Synth 8-7071] port 'debug_r0' of module 'stored_cpu' is unconnected for instance 'u_cpu' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:13]
+WARNING: [Synth 8-7071] port 'debug_r1' of module 'stored_cpu' is unconnected for instance 'u_cpu' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:13]
+WARNING: [Synth 8-7071] port 'debug_r2' of module 'stored_cpu' is unconnected for instance 'u_cpu' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:13]
+WARNING: [Synth 8-7071] port 'debug_r3' of module 'stored_cpu' is unconnected for instance 'u_cpu' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:13]
+WARNING: [Synth 8-7023] instance 'u_cpu' of module 'stored_cpu' has 19 connections declared, but only 10 given [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:13]
+INFO: [Synth 8-6157] synthesizing module 'uart_tx' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/uart_tx.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'baud_tick' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/baud_tick.sv:1]
+	Parameter CLK_FREQ bound to: 32'sb00000101111101011110000100000000 
+	Parameter BAUD bound to: 32'sb00000000000000011100001000000000 
+INFO: [Synth 8-6155] done synthesizing module 'baud_tick' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/baud_tick.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'uart_tx_shift' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/uart_tx_shift.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'uart_tx_shift' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/uart_tx_shift.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'uart_tx_controller' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/uart_tx_controller.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'uart_tx_controller' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/uart_tx_controller.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'uart_tx' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/uart_tx.sv:2]
+WARNING: [Synth 8-7071] port 'busy' of module 'uart_tx' is unconnected for instance 'u_tx' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:19]
+WARNING: [Synth 8-7023] instance 'u_tx' of module 'uart_tx' has 7 connections declared, but only 6 given [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:19]
+INFO: [Synth 8-6157] synthesizing module 'uart_rx' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/uart_rx.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'uart_rx_shift' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/uart_rx_shift.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'uart_rx_shift' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/uart_rx_shift.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'uart_rx_controller' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/uart_rx_controller.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'uart_rx_controller' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/uart_rx_controller.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'uart_rx' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/uart_rx.sv:2]
+WARNING: [Synth 8-7071] port 'busy' of module 'uart_rx' is unconnected for instance 'u_rx' [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:23]
+WARNING: [Synth 8-7023] instance 'u_rx' of module 'uart_rx' has 7 connections declared, but only 6 given [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'Bac_Final_Top' (0#1) [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sources_1/new/top_level.sv:1]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2278.168 ; gain = 572.125 ; free physical = 14888 ; free virtual = 26382
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2293.012 ; gain = 586.969 ; free physical = 14888 ; free virtual = 26382
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2293.012 ; gain = 586.969 ; free physical = 14888 ; free virtual = 26382
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2293.012 ; gain = 0.000 ; free physical = 14888 ; free virtual = 26382
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/constrs_1/imports/ECE480-481-Work/Basys-3-Master.xdc]
+Finished Parsing XDC File [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/constrs_1/imports/ECE480-481-Work/Basys-3-Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/constrs_1/imports/ECE480-481-Work/Basys-3-Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Bac_Final_Top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Bac_Final_Top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2409.750 ; gain = 0.000 ; free physical = 14858 ; free virtual = 26351
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2409.785 ; gain = 0.000 ; free physical = 14858 ; free virtual = 26351
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2409.785 ; gain = 703.742 ; free physical = 14917 ; free virtual = 26411
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2417.754 ; gain = 711.711 ; free physical = 14917 ; free virtual = 26411
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2417.754 ; gain = 711.711 ; free physical = 14917 ; free virtual = 26411
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'stored_cpu_controller'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'uart_tx_controller'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'uart_rx_controller'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 S_FETCH |                              000 |                              000
+                    S_IR |                              001 |                              001
+                S_DECODE |                              010 |                              010
+                  S_HALT |                              011 |                              111
+                  S_EXEC |                              100 |                              100
+                    S_RX |                              101 |                              011
+                    S_WB |                              110 |                              101
+                   S_INC |                              111 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'stored_cpu_controller'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                              000
+                 PRELOAD |                              001 |                              001
+                    LOAD |                              010 |                              010
+                TRANSMIT |                              011 |                              011
+                    DONE |                              100 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'uart_tx_controller'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                           000001 |                              000
+              WAIT_START |                           000010 |                              001
+                   START |                           000100 |                              010
+                 RECEIVE |                           001000 |                              011
+                    STOP |                           010000 |                              100
+                    DONE |                           100000 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'uart_rx_controller'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2417.754 ; gain = 711.711 ; free physical = 14916 ; free virtual = 26411
+---------------------------------------------------------------------------------
+INFO: [Synth 8-223] decloning instance 'u_cpu/u_datapath/u_rf/g_regs[0].u_reg' (regN__parameterized1) to 'u_cpu/u_datapath/u_rf/g_regs[4].u_reg'
+INFO: [Synth 8-223] decloning instance 'u_cpu/u_datapath/u_rf/g_regs[1].u_reg' (regN__parameterized1) to 'u_cpu/u_datapath/u_rf/g_regs[5].u_reg'
+INFO: [Synth 8-223] decloning instance 'u_cpu/u_datapath/u_rf/g_regs[2].u_reg' (regN__parameterized1) to 'u_cpu/u_datapath/u_rf/g_regs[6].u_reg'
+INFO: [Synth 8-223] decloning instance 'u_cpu/u_datapath/u_rf/g_regs[3].u_reg' (regN__parameterized1) to 'u_cpu/u_datapath/u_rf/g_regs[7].u_reg'
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   10 Bit       Adders := 2     
+	   2 Input    8 Bit       Adders := 1     
+	   3 Input    8 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 3     
++---XORs : 
+	   2 Input      8 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 8     
++---Registers : 
+	               16 Bit    Registers := 1     
+	               10 Bit    Registers := 4     
+	                8 Bit    Registers := 10    
+	                4 Bit    Registers := 3     
+	                1 Bit    Registers := 5     
++---Muxes : 
+	   2 Input   10 Bit        Muxes := 3     
+	   4 Input    8 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 2     
+	   2 Input    6 Bit        Muxes := 3     
+	   6 Input    6 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 2     
+	   8 Input    3 Bit        Muxes := 1     
+	  13 Input    3 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 1     
+	   6 Input    1 Bit        Muxes := 17    
+	   8 Input    1 Bit        Muxes := 10    
+	   2 Input    1 Bit        Muxes := 12    
+	   5 Input    1 Bit        Muxes := 7     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2417.754 ; gain = 711.711 ; free physical = 14914 ; free virtual = 26413
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++--------------+------------+---------------+----------------+
+|Module Name   | RTL Object | Depth x Width | Implemented As | 
++--------------+------------+---------------+----------------+
+|cpu_rom       | mem        | 8x10          | LUT            | 
+|Bac_Final_Top | p_0_out    | 8x10          | LUT            | 
++--------------+------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2464.754 ; gain = 758.711 ; free physical = 14843 ; free virtual = 26343
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2498.785 ; gain = 792.742 ; free physical = 14824 ; free virtual = 26324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2514.801 ; gain = 808.758 ; free physical = 14805 ; free virtual = 26305
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2669.613 ; gain = 963.570 ; free physical = 14676 ; free virtual = 26176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2669.613 ; gain = 963.570 ; free physical = 14676 ; free virtual = 26176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2669.613 ; gain = 963.570 ; free physical = 14676 ; free virtual = 26176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2669.613 ; gain = 963.570 ; free physical = 14676 ; free virtual = 26176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2669.613 ; gain = 963.570 ; free physical = 14676 ; free virtual = 26176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2669.613 ; gain = 963.570 ; free physical = 14676 ; free virtual = 26176
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |     5|
+|3     |LUT1   |     5|
+|4     |LUT2   |    14|
+|5     |LUT3   |    32|
+|6     |LUT4   |    38|
+|7     |LUT5   |    38|
+|8     |LUT6   |    77|
+|9     |FDRE   |   145|
+|10    |FDSE   |    10|
+|11    |IBUF   |     3|
+|12    |OBUF   |     4|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2669.613 ; gain = 963.570 ; free physical = 14676 ; free virtual = 26176
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2669.613 ; gain = 846.797 ; free physical = 14676 ; free virtual = 26176
+Synthesis Optimization Complete : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2669.621 ; gain = 963.570 ; free physical = 14676 ; free virtual = 26176
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2669.621 ; gain = 0.000 ; free physical = 14676 ; free virtual = 26176
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2725.641 ; gain = 0.000 ; free physical = 14835 ; free virtual = 26337
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 5001d84d
+INFO: [Common 17-83] Releasing license: Synthesis
+81 Infos, 20 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:19 ; elapsed = 00:00:17 . Memory (MB): peak = 2725.676 ; gain = 1114.000 ; free physical = 14836 ; free virtual = 26337
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2075.810; main = 2075.810; forked = 369.560
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3407.844; main = 2725.645; forked = 990.086
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2749.652 ; gain = 0.000 ; free physical = 14836 ; free virtual = 26337
+INFO: [Common 17-1381] The checkpoint '/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.runs/synth_1/Bac_Final_Top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file Bac_Final_Top_utilization_synth.rpt -pb Bac_Final_Top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec  3 17:25:45 2026...

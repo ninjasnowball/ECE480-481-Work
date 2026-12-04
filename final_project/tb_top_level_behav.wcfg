@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_top_level_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_top_level" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="1,411.000001 us"></ZoomEndTime>
+      <Cursor1Time time="103,473.535000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="533"></NameColumnWidth>
+      <ValueColumnWidth column_width="187"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="37" />
+   <wvobject type="logic" fp_name="/tb_top_level/clk">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/rx">
+      <obj_property name="ElementShortName">rx</obj_property>
+      <obj_property name="ObjectShortName">rx</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/tx">
+      <obj_property name="ElementShortName">tx</obj_property>
+      <obj_property name="ObjectShortName">tx</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/rst">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/input_req">
+      <obj_property name="ElementShortName">input_req</obj_property>
+      <obj_property name="ObjectShortName">input_req</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/halted">
+      <obj_property name="ElementShortName">halted</obj_property>
+      <obj_property name="ObjectShortName">halted</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/dut/rx_done">
+      <obj_property name="ElementShortName">rx_done</obj_property>
+      <obj_property name="ObjectShortName">rx_done</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/dut/tx_done">
+      <obj_property name="ElementShortName">tx_done</obj_property>
+      <obj_property name="ObjectShortName">tx_done</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/dut/tx_await">
+      <obj_property name="ElementShortName">tx_await</obj_property>
+      <obj_property name="ObjectShortName">tx_await</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/rx_data">
+      <obj_property name="ElementShortName">rx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/tx_data">
+      <obj_property name="ElementShortName">tx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">tx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/dut/u_tx/busy">
+      <obj_property name="ElementShortName">busy</obj_property>
+      <obj_property name="ObjectShortName">busy</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/dut/u_tx/load">
+      <obj_property name="ElementShortName">load</obj_property>
+      <obj_property name="ObjectShortName">load</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/dut/u_tx/shift">
+      <obj_property name="ElementShortName">shift</obj_property>
+      <obj_property name="ObjectShortName">shift</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/dut/u_tx/baud_en">
+      <obj_property name="ElementShortName">baud_en</obj_property>
+      <obj_property name="ObjectShortName">baud_en</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/dut/u_tx/bit_clear">
+      <obj_property name="ElementShortName">bit_clear</obj_property>
+      <obj_property name="ObjectShortName">bit_clear</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/dut/u_tx/bit_inc">
+      <obj_property name="ElementShortName">bit_inc</obj_property>
+      <obj_property name="ObjectShortName">bit_inc</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/dut/u_tx/bit_tick">
+      <obj_property name="ElementShortName">bit_tick</obj_property>
+      <obj_property name="ObjectShortName">bit_tick</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/dut/u_tx/last_bit">
+      <obj_property name="ElementShortName">last_bit</obj_property>
+      <obj_property name="ObjectShortName">last_bit</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/u_tx/bit_count">
+      <obj_property name="ElementShortName">bit_count[3:0]</obj_property>
+      <obj_property name="ObjectShortName">bit_count[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/u_tx/data_latched">
+      <obj_property name="ElementShortName">data_latched[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data_latched[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/u_tx/u_ctrl/state">
+      <obj_property name="ElementShortName">state[2:0]</obj_property>
+      <obj_property name="ObjectShortName">state[2:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/u_cpu/u_controller/state">
+      <obj_property name="ElementShortName">state[2:0]</obj_property>
+      <obj_property name="ObjectShortName">state[2:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/dut/u_cpu/u_datapath/pc_en">
+      <obj_property name="ElementShortName">pc_en</obj_property>
+      <obj_property name="ObjectShortName">pc_en</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/u_cpu/u_datapath/pc">
+      <obj_property name="ElementShortName">pc[3:0]</obj_property>
+      <obj_property name="ObjectShortName">pc[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/u_cpu/u_datapath/u_pc/branch_target">
+      <obj_property name="ElementShortName">branch_target[3:0]</obj_property>
+      <obj_property name="ObjectShortName">branch_target[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/u_cpu/u_datapath/ir">
+      <obj_property name="ElementShortName">ir[15:0]</obj_property>
+      <obj_property name="ObjectShortName">ir[15:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/dut/u_cpu/u_datapath/u_pc/take_branch">
+      <obj_property name="ElementShortName">take_branch</obj_property>
+      <obj_property name="ObjectShortName">take_branch</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/dut/u_cpu/u_datapath/u_decode/is_uart">
+      <obj_property name="ElementShortName">is_uart</obj_property>
+      <obj_property name="ObjectShortName">is_uart</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_level/dut/u_cpu/u_datapath/u_decode/is_jump">
+      <obj_property name="ElementShortName">is_jump</obj_property>
+      <obj_property name="ObjectShortName">is_jump</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/u_cpu/u_datapath/operand_b">
+      <obj_property name="ElementShortName">operand_b[7:0]</obj_property>
+      <obj_property name="ObjectShortName">operand_b[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/u_cpu/u_datapath/rd">
+      <obj_property name="ElementShortName">rd[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rd[2:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/u_cpu/u_datapath/rs">
+      <obj_property name="ElementShortName">rs[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rs[2:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/u_cpu/debug_r0">
+      <obj_property name="ElementShortName">debug_r0[7:0]</obj_property>
+      <obj_property name="ObjectShortName">debug_r0[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/u_cpu/debug_r1">
+      <obj_property name="ElementShortName">debug_r1[7:0]</obj_property>
+      <obj_property name="ObjectShortName">debug_r1[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/u_cpu/debug_r2">
+      <obj_property name="ElementShortName">debug_r2[7:0]</obj_property>
+      <obj_property name="ObjectShortName">debug_r2[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_level/dut/u_cpu/debug_r3">
+      <obj_property name="ElementShortName">debug_r3[7:0]</obj_property>
+      <obj_property name="ObjectShortName">debug_r3[7:0]</obj_property>
+   </wvobject>
+</wave_config>
