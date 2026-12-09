@@ -1,2 +1,4 @@
 Time resolution is 1 ps
-INFO: xsimkernel Simulation Memory Usage: 279252 KB (Peak: 336524 KB), Simulation CPU Usage: 2500 ms
+All tests passed with no errors
+$finish called at time : 2234215 ns : File "/home/ninjasnowball/CodeRepositories/ECE480-481-Work/final_project/final_project.srcs/sim_1/new/tb_top_level.sv" Line 37
+INFO: xsimkernel Simulation Memory Usage: 288172 KB (Peak: 336732 KB), Simulation CPU Usage: 770 ms

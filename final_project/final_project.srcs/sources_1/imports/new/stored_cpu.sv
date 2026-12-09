@@ -13,7 +13,7 @@ module stored_cpu #(
     output logic [7:0] tx_data,
     output logic [7:0] debug_reg,
     output logic [3:0] debug_pc,
-    output logic [7:0] debug_ir,
+    output logic [15:0] debug_ir,
     output logic [2:0] debug_state,
     output logic       halted,
     output logic       illegal_instr,

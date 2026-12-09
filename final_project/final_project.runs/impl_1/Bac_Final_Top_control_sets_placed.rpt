@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
-| Date         : Thu Dec  3 17:25:57 2026
+| Date         : Tue Dec  8 20:50:53 2026
 | Host         : msiarch running 64-bit Arch Linux
 | Command      : report_control_sets -verbose -file Bac_Final_Top_control_sets_placed.rpt
 | Design       : Bac_Final_Top
@@ -74,24 +74,24 @@ Table of Contents
 |  Clock Signal  |                    Enable Signal                    |               Set/Reset Signal               | Slice Load Count | Bel Load Count | Bels / Slice |
 +----------------+-----------------------------------------------------+----------------------------------------------+------------------+----------------+--------------+
 |  clk_IBUF_BUFG | u_cpu/u_controller/illegal_seen_i_1_n_0             | rst_IBUF                                     |                1 |              1 |         1.00 |
-|  clk_IBUF_BUFG |                                                     |                                              |                2 |              4 |         2.00 |
 |  clk_IBUF_BUFG | u_tx/u_ctrl/E[0]                                    | u_tx/u_ctrl/SR[0]                            |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG |                                                     |                                              |                2 |              4 |         2.00 |
 |  clk_IBUF_BUFG | u_rx/u_ctrl/FSM_onehot_state[5]_i_1_n_0             | rst_IBUF                                     |                1 |              6 |         6.00 |
-|  clk_IBUF_BUFG | u_cpu/u_controller/q_reg[9]_0[0]                    | rst_IBUF                                     |                3 |              8 |         2.67 |
-|  clk_IBUF_BUFG | u_cpu/u_controller/q_reg[9]_1[0]                    | rst_IBUF                                     |                2 |              8 |         4.00 |
-|  clk_IBUF_BUFG | u_cpu/u_controller/q_reg[9][0]                      | rst_IBUF                                     |                2 |              8 |         4.00 |
-|  clk_IBUF_BUFG | u_cpu/u_controller/E[0]                             | rst_IBUF                                     |                2 |              8 |         4.00 |
-|  clk_IBUF_BUFG | u_cpu/u_controller/FSM_sequential_state_reg[2]_0[0] | rst_IBUF                                     |                4 |              8 |         2.00 |
-|  clk_IBUF_BUFG | u_cpu/u_controller/FSM_sequential_state_reg[1]_0[0] | rst_IBUF                                     |                6 |              8 |         1.33 |
 |  clk_IBUF_BUFG | u_rx/u_ctrl/Q[1]                                    | rst_IBUF                                     |                2 |              8 |         4.00 |
 |  clk_IBUF_BUFG | u_rx/u_ctrl/E[0]                                    | rst_IBUF                                     |                1 |              8 |         8.00 |
 |  clk_IBUF_BUFG | u_tx/u_ctrl/FSM_sequential_state_reg[2]_0[0]        | rst_IBUF                                     |                1 |              8 |         8.00 |
 |  clk_IBUF_BUFG | u_tx/u_ctrl/tick_reg                                |                                              |                2 |              8 |         4.00 |
-|  clk_IBUF_BUFG | u_cpu/u_controller/FSM_sequential_state_reg[0]_1[0] |                                              |                2 |              9 |         4.50 |
+|  clk_IBUF_BUFG | u_cpu/u_controller/FSM_sequential_state_reg[2]_0[0] | rst_IBUF                                     |                4 |              8 |         2.00 |
+|  clk_IBUF_BUFG | u_cpu/u_controller/FSM_sequential_state_reg[1]_0[0] | rst_IBUF                                     |                6 |              8 |         1.33 |
+|  clk_IBUF_BUFG | u_cpu/u_controller/E[0]                             | rst_IBUF                                     |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | u_cpu/u_controller/q_reg[9]_1[0]                    | rst_IBUF                                     |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | u_cpu/u_controller/q_reg[9]_0[0]                    | rst_IBUF                                     |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | u_cpu/u_controller/q_reg[9][0]                      | rst_IBUF                                     |                2 |              8 |         4.00 |
 |  clk_IBUF_BUFG | u_cpu/u_controller/FSM_sequential_state_reg[0]_0[0] | rst_IBUF                                     |                3 |              9 |         3.00 |
+|  clk_IBUF_BUFG | u_cpu/u_controller/FSM_sequential_state_reg[0]_1[0] |                                              |                2 |              9 |         4.50 |
 |  clk_IBUF_BUFG |                                                     | u_tx/u_ctrl/FSM_sequential_state_reg[2]_2[0] |                3 |             10 |         3.33 |
-|  clk_IBUF_BUFG |                                                     | rst_IBUF                                     |                7 |             10 |         1.43 |
 |  clk_IBUF_BUFG |                                                     | u_rx/u_ctrl/SR[0]                            |                3 |             10 |         3.33 |
+|  clk_IBUF_BUFG |                                                     | rst_IBUF                                     |                7 |             10 |         1.43 |
 |  clk_IBUF_BUFG | u_rx/u_ctrl/bit_tick_reg[0]                         | u_cpu/u_controller/SR[0]                     |                2 |             12 |         6.00 |
 +----------------+-----------------------------------------------------+----------------------------------------------+------------------+----------------+--------------+
 

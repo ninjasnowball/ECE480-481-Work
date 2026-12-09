@@ -1,40 +1,5 @@
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="ninjasnowball" Host="msiarch" Pid="10866" HostCore="20" HostMemory="32545500">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="ninjasnowball" Host="msiarch" Pid="28921" HostCore="20" HostMemory="32545500">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="ninjasnowball" Host="msiarch" Pid="31875" HostCore="20" HostMemory="32545500">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="ninjasnowball" Host="msiarch" Pid="51557" HostCore="20" HostMemory="32545500">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="ninjasnowball" Host="msiarch" Pid="76972" HostCore="20" HostMemory="32545500">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="ninjasnowball" Host="msiarch" Pid="99207" HostCore="20" HostMemory="32545500">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="ninjasnowball" Host="msiarch" Pid="123964" HostCore="20" HostMemory="32545500">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="ninjasnowball" Host="msiarch" Pid="150210" HostCore="20" HostMemory="32545500">
+    <Process Command="vivado" Owner="ninjasnowball" Host="msiarch" Pid="29492" HostCore="20" HostMemory="32545504">
     </Process>
 </ProcessHandle>
