@@ -7,7 +7,7 @@ module Bac_Final_Top #(parameter MEM_FILE = "program_sub.mem")(
 	output logic halted,
 	output logic illegal_instr
 );
-    logic rx_done, tx_done, tx_await,tx_delay, tx_start;
+    logic rx_done, tx_done, tx_await, tx_start;
     logic [7:0] rx_data, tx_data;
     
     stored_cpu #(.MEM_FILE(MEM_FILE)) u_cpu (

@@ -37,19 +37,16 @@ module stored_cpu_controller (
     logic [2:0] state, next_state;
     logic       illegal_seen;
 
-    // State and illegal-instruction flag registers.
     always_ff @(posedge clk) begin
         if (rst) begin
             state        <= S_FETCH;
             illegal_seen <= 1'b0;
         end else begin
             state <= next_state;
-            // TODO 1: illegal_seen?
             if(!is_valid &(state == S_DECODE)) illegal_seen <= 1'b1;
         end
     end
 
-    // Next-state logic.
     always_comb begin
         next_state = state;
         case (state)
@@ -57,7 +54,6 @@ module stored_cpu_controller (
             S_IR:    next_state = S_DECODE;
 
             S_DECODE: begin
-                // TODO 2
                 if(!is_valid | is_halt)
                     next_state = S_HALT;
                 else if (is_ldi)
@@ -82,7 +78,6 @@ module stored_cpu_controller (
         endcase
     end
 
-    // Moore-style controls. Every output gets a default assignment.
     always_comb begin
         rom_en        = 1'b0;
         ir_en         = 1'b0;
@@ -97,11 +92,9 @@ module stored_cpu_controller (
 
         case (state)
             S_FETCH: begin
-                // TODO 3
                 rom_en = 1'b1;
             end
             S_IR: begin
-                // TODO 4
                 ir_en = 1'b1;
             end
             S_RX: begin
